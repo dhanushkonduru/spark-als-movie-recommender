@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment
+venv/
+.env
+
+# Mac
+.DS_Store
+
+# Data (optional - comment if you want dataset included)
+data/
+
+# Outputs
+outputs/
+
+# Spark
+spark-warehouse/
+
+# Logs
+*.log
